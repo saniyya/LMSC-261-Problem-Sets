@@ -10,7 +10,7 @@ clock = pygame.time.Clock()
 
 # Music
 pygame.mixer.music.load("Mars_Under_Water.mp3")
-pygame.mixer.music.play()
+pygame.mixer.music.play(-1)
 
 # Defining the fish and it's ability to wrap around the screen
 class FishWrapping(pygame.sprite.Sprite):
